@@ -37,7 +37,7 @@ const AddStudent = () => {
   const getStudents = async () => {
     try {
       const apiResponse = await axios.get(
-        'http://localhost:3000/students'
+        'https://rectcruddb-1.onrender.com/students'
       );
 
       setStudents(apiResponse.data);
@@ -68,7 +68,7 @@ const AddStudent = () => {
   const createStudent = async () => {
     try {
       const apiResponse = await axios.post(
-        'http://localhost:3000/students',
+        'https://rectcruddb-1.onrender.com/students',
         studentData
       );
 
